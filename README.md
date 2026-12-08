@@ -1,4 +1,3 @@
 - 👋 Hi, I’m Kiran G
-- 👀 I’m interested in Web Development!
-- 🌱 I’m currently learning Full-Stack Development.
+- 👀 I’m a Full-Stack Developer!
 - 📫 Reach me- mail@kirang.me
